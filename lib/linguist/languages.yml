@@ -6266,6 +6266,16 @@ Pike:
   tm_scope: source.pike
   ace_mode: text
   language_id: 287
+Pirbaba:
+  type: programming
+  color: "#006a4e"
+  extensions:
+  - ".prr"
+  interpreters:
+  - pirbaba
+  tm_scope: source.pirbaba
+  ace_mode: text
+  language_id: 1056866660
 Pip Requirements:
   type: data
   color: "#FFD343"
